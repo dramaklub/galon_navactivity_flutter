@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "591051677108",
+    "project_id": "galon-nav-app",
+    "storage_bucket": "galon-nav-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:591051677108:android:303539ab0d4eb9e46f26e1",
+        "android_client_info": {
+          "package_name": "com.example.galon_navigation_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXJth7KWcSgQvcIBRqg9U3AT5tnvapzrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
